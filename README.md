@@ -1,4 +1,4 @@
-# Course Management Dashboard 🎓
+# Course Management WebApplication 🎓
 
 A modern, full-stack web application designed to efficiently manage, track, and organize courses. This project utilizes React, Express, and Node.js to provide a robust REST API architecture.
 
